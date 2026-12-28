@@ -1,0 +1,202 @@
+[
+ {
+  "slug": "example",
+  "url": "https://example.com",
+  "bb": {
+   "html_ok": true,
+   "html_median_s": 0.69,
+   "html_times_s": [
+    0.948,
+    0.69,
+    0.659
+   ],
+   "html_peak_pss_mb": 16.3,
+   "html_peak_rss_mb": 17.9,
+   "title": "Example Domain",
+   "html_len": 1989,
+   "markdown_exit": 0,
+   "markdown_s": 0.572,
+   "markdown_len": 1343,
+   "shot_exit": 0,
+   "shot_s": 1.726,
+   "shot_peak_pss_mb": 53.1,
+   "shot_png_valid": true,
+   "shot_bytes": 96908
+  },
+  "pw": {
+   "html_ok": true,
+   "html_median_s": 4.435,
+   "html_times_s": [
+    4.399,
+    4.609,
+    4.435
+   ],
+   "html_peak_pss_mb": 555.1,
+   "html_peak_rss_mb": 1425.9,
+   "title": "Example Domain",
+   "html_len": 1989,
+   "shot_exit": 0,
+   "shot_s": 4.323,
+   "shot_peak_pss_mb": 563.0,
+   "shot_png_valid": true,
+   "shot_bytes": 83786
+  }
+ },
+ {
+  "slug": "alphaflux",
+  "url": "https://alphaflux.net",
+  "bb": {
+   "html_ok": true,
+   "html_median_s": 1.724,
+   "html_times_s": [
+    1.925,
+    1.724,
+    1.716
+   ],
+   "html_peak_pss_mb": 34.6,
+   "html_peak_rss_mb": 36.4,
+   "title": "AlphaFlux: AI Phone Answering, Leads, Bookings and Invoices for Service Businesses",
+   "html_len": 184011,
+   "markdown_exit": 0,
+   "markdown_s": 1.639,
+   "markdown_len": 4935,
+   "shot_exit": 0,
+   "shot_s": 3.481,
+   "shot_peak_pss_mb": 51.6,
+   "shot_png_valid": true,
+   "shot_bytes": 733536
+  },
+  "pw": {
+   "html_ok": true,
+   "html_median_s": 10.844,
+   "html_times_s": [
+    10.772,
+    10.844,
+    10.934
+   ],
+   "html_peak_pss_mb": 765.1,
+   "html_peak_rss_mb": 1658.0,
+   "title": "AlphaFlux: AI Phone Answering, Leads, Bookings and Invoices for Service Businesses",
+   "html_len": 184355,
+   "shot_exit": 0,
+   "shot_s": 11.46,
+   "shot_peak_pss_mb": 750.2,
+   "shot_png_valid": true,
+   "shot_bytes": 722074
+  }
+ },
+ {
+  "slug": "wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Headless_browser",
+  "bb": {
+   "html_error": "| blood-browser: returned with 2 requests pending",
+   "html_ok": false,
+   "markdown_exit": 0,
+   "markdown_s": 1.364,
+   "markdown_len": 18658,
+   "shot_exit": 0,
+   "shot_s": 11.002,
+   "shot_peak_pss_mb": 95.8,
+   "shot_png_valid": true,
+   "shot_bytes": 178725,
+   "html_retries": [
+    {
+     "wall_s": 2.762,
+     "exit": 0,
+     "peak_pss_mb": 79.8
+    },
+    {
+     "wall_s": 2.462,
+     "exit": 0,
+     "peak_pss_mb": 80.4
+    },
+    {
+     "wall_s": 2.417,
+     "exit": 0,
+     "peak_pss_mb": 80.0
+    }
+   ],
+   "html_retry_error": null
+  },
+  "pw": {
+   "html_ok": true,
+   "html_median_s": 10.543,
+   "html_times_s": [
+    21.445,
+    10.405,
+    10.543
+   ],
+   "html_peak_pss_mb": 636.6,
+   "html_peak_rss_mb": 1536.5,
+   "title": "Headless browser - Wikipedia",
+   "html_len": 543865,
+   "shot_exit": 0,
+   "shot_s": 9.854,
+   "shot_peak_pss_mb": 603.7,
+   "shot_png_valid": true,
+   "shot_bytes": 156452
+  }
+ },
+ {
+  "slug": "weather",
+  "url": "https://weather.com",
+  "bb": {
+   "html_ok": true,
+   "html_median_s": 30.161,
+   "html_times_s": [
+    27.705,
+    30.174,
+    30.161
+   ],
+   "html_peak_pss_mb": 773.8,
+   "html_peak_rss_mb": 775.6,
+   "title": "National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",
+   "html_len": 884996,
+   "markdown_exit": 0,
+   "markdown_s": 30.168,
+   "markdown_len": 18896,
+   "shot_exit": 0,
+   "shot_s": 30.258,
+   "shot_peak_pss_mb": 805.2,
+   "shot_png_valid": true,
+   "shot_bytes": 207114
+  },
+  "pw": {
+   "html_error": "TITLE: Access Denied\nHTMLLEN: 289\n |",
+   "html_ok": false,
+   "shot_exit": 3,
+   "shot_error": "TITLE: Access Denied\n |"
+  }
+ },
+ {
+  "slug": "bbc",
+  "url": "https://www.bbc.com",
+  "bb": {
+   "html_ok": true,
+   "html_median_s": 11.662,
+   "html_times_s": [
+    17.329,
+    8.294,
+    11.662
+   ],
+   "html_peak_pss_mb": 281.6,
+   "html_peak_rss_mb": 283.4,
+   "title": "BBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video &amp; Audio",
+   "html_len": 706527,
+   "markdown_exit": 0,
+   "markdown_s": 30.068,
+   "markdown_len": 62061,
+   "shot_exit": 0,
+   "shot_s": 13.001,
+   "shot_peak_pss_mb": 274.6,
+   "shot_png_valid": true,
+   "shot_bytes": 100924
+  },
+  "pw": {
+   "html_error": "TITLE: BBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio\nHTMLLEN: 703763\n |",
+   "html_ok": false,
+   "shot_exit": 3,
+   "shot_error": "NAVFAIL: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.bbc.com/\", waiting until \"networkidle\"\n\n |"
+  }
+ }
+]

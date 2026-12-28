@@ -1,0 +1,19 @@
+{
+  "pw_bbc_load": {
+    "note": "Playwright with wait_until=load instead of networkidle",
+    "html_runs_s": [33.335, 33.595, 33.769],
+    "html_median_s": 33.595,
+    "html_peak_pss_mb_range": [679.6, 699.2],
+    "shot_s": 30.928,
+    "shot_peak_pss_mb": 691.4,
+    "title": "BBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio",
+    "html_len_last_run": 690820
+  },
+  "pw_weather_load": {
+    "note": "Playwright with wait_until=load instead of networkidle",
+    "html_s": 3.805,
+    "html_peak_pss_mb": 543.7,
+    "title": "National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",
+    "html_len": 497510
+  }
+}
